@@ -32,46 +32,31 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "Services",
-          id: "features",
-        },
+          name: "Services",          id: "features"},
         {
-          name: "Pricing",
-          id: "pricing",
-        },
+          name: "Pricing",          id: "pricing"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Subham E-Mitra"
       button={{
-        text: "Call Now",
-        href: "tel:8890100340",
-      }}
+        text: "Call Now",        href: "tel:8890100340"}}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       title="Subham E-Mitra Service"
       description="Expert e-mitra solutions by Parthviraj Meena. Fast, reliable, and digital-first services for all your document and registration needs."
       buttons={[
         {
-          text: "Get Started",
-          href: "#features",
-        },
+          text: "Get Started",          href: "#features"},
         {
-          text: "Call Now",
-          href: "tel:8890100340",
-        },
+          text: "Call Now",          href: "tel:8890100340"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/round-particle-lines-futuristic-gradient-wallpaper_53876-97643.jpg"
     />
@@ -82,9 +67,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Welcome to Subham E-Mitra"
       description={[
-        "Owned by Parthviraj Meena, we provide professional e-mitra assistance in your neighborhood. We ensure quality, speed, and accuracy in every service we deliver.",
-        "From government documentation to digital payments, we handle it all with care.",
-      ]}
+        "Owned by Parthviraj Meena, we provide professional e-mitra assistance in your neighborhood. We ensure quality, speed, and accuracy in every service we deliver.",        "From government documentation to digital payments, we handle it all with care."]}
     />
   </div>
 
@@ -96,23 +79,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "Form Filling",
-          description: "Expert assistance with all government forms.",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-documents-stack_23-2151088820.jpg",
-          imageAlt: "Form filling",
-        },
+          title: "Form Filling",          description: "Expert assistance with all government forms.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-documents-stack_23-2151088820.jpg",          imageAlt: "Form filling"},
         {
-          title: "Banking Services",
-          description: "Secure Aadhar-enabled payment and withdrawal.",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-cartoon-view-law-enforcement-building_23-2151419509.jpg",
-          imageAlt: "Banking",
-        },
+          title: "Banking Services",          description: "Secure Aadhar-enabled payment and withdrawal.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-cartoon-view-law-enforcement-building_23-2151419509.jpg",          imageAlt: "Banking"},
         {
-          title: "Certificates",
-          description: "Fast registration for caste, income, and domicile.",
-          imageSrc: "http://img.b2bpic.net/free-photo/black-office-business-equipment-black-background_1387-732.jpg",
-          imageAlt: "Certificates",
-        },
+          title: "Certificates",          description: "Fast registration for caste, income, and domicile.",          imageSrc: "http://img.b2bpic.net/free-photo/black-office-business-equipment-black-background_1387-732.jpg",          imageAlt: "Certificates"},
       ]}
       title="Our Services"
       description="Comprehensive digital solutions tailored to meet your daily requirements."
@@ -126,37 +97,19 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "basic",
-          badge: "Basic",
-          price: "₹50",
-          subtitle: "Per document submission",
-          features: [
-            "Quick processing",
-            "Data validation",
-            "Email/Print included",
-          ],
+          id: "basic",          badge: "Basic",          price: "₹50",          subtitle: "Per document submission",          features: [
+            "Quick processing",            "Data validation",            "Email/Print included"],
           buttons: [
             {
-              text: "Select",
-              href: "#contact",
-            },
+              text: "Select",              href: "#contact"},
           ],
         },
         {
-          id: "premium",
-          badge: "Premium",
-          price: "₹200",
-          subtitle: "Comprehensive registration",
-          features: [
-            "Priority handling",
-            "Document pickup",
-            "End-to-end status tracking",
-          ],
+          id: "premium",          badge: "Premium",          price: "₹200",          subtitle: "Comprehensive registration",          features: [
+            "Priority handling",            "Document pickup",            "End-to-end status tracking"],
           buttons: [
             {
-              text: "Select",
-              href: "#contact",
-            },
+              text: "Select",              href: "#contact"},
           ],
         },
       ]}
@@ -172,20 +125,11 @@ export default function LandingPage() {
       tag="Our Impact"
       metrics={[
         {
-          id: "m1",
-          value: "1500+",
-          description: "Documents Filed",
-        },
+          id: "m1",          value: "1500+",          description: "Documents Filed"},
         {
-          id: "m2",
-          value: "500+",
-          description: "Happy Clients",
-        },
+          id: "m2",          value: "500+",          description: "Happy Clients"},
         {
-          id: "m3",
-          value: "24/7",
-          description: "Support Ready",
-        },
+          id: "m3",          value: "24/7",          description: "Support Ready"},
       ]}
       metricsAnimation="slide-up"
     />
@@ -197,45 +141,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "t1",
-          title: "Great Service",
-          quote: "Parthviraj provided excellent help with my application.",
-          name: "Rahul S.",
-          role: "Resident",
-          imageSrc: "http://img.b2bpic.net/free-photo/feedback-comment-survey-support-response-bar-word_53876-133786.jpg",
-        },
+          id: "t1",          title: "Great Service",          quote: "Parthviraj provided excellent help with my application.",          name: "Rahul S.",          role: "Resident",          imageSrc: "http://img.b2bpic.net/free-photo/feedback-comment-survey-support-response-bar-word_53876-133786.jpg"},
         {
-          id: "t2",
-          title: "Fast Processing",
-          quote: "Efficient and accurate digital services.",
-          name: "Anita K.",
-          role: "Student",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-standing-with-arms-crossed-kitchen_107420-12356.jpg",
-        },
+          id: "t2",          title: "Fast Processing",          quote: "Efficient and accurate digital services.",          name: "Anita K.",          role: "Student",          imageSrc: "http://img.b2bpic.net/free-photo/woman-standing-with-arms-crossed-kitchen_107420-12356.jpg"},
         {
-          id: "t3",
-          title: "Reliable E-Mitra",
-          quote: "I get all my work done here seamlessly.",
-          name: "Vikram M.",
-          role: "Business Owner",
-          imageSrc: "http://img.b2bpic.net/free-photo/hispanic-young-man-smiling-wearing-headphones-university-campus_839833-11696.jpg",
-        },
+          id: "t3",          title: "Reliable E-Mitra",          quote: "I get all my work done here seamlessly.",          name: "Vikram M.",          role: "Business Owner",          imageSrc: "http://img.b2bpic.net/free-photo/hispanic-young-man-smiling-wearing-headphones-university-campus_839833-11696.jpg"},
         {
-          id: "t4",
-          title: "Very Professional",
-          quote: "Supportive staff and timely updates.",
-          name: "Sonia P.",
-          role: "Teacher",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-dentist-dentistry-concept-dental-treatment_169016-66975.jpg",
-        },
+          id: "t4",          title: "Very Professional",          quote: "Supportive staff and timely updates.",          name: "Sonia P.",          role: "Teacher",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-female-dentist-dentistry-concept-dental-treatment_169016-66975.jpg"},
         {
-          id: "t5",
-          title: "Trusted Partner",
-          quote: "The go-to e-mitra point for our village.",
-          name: "Rajesh T.",
-          role: "Farmer",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-man-saluting_23-2149061659.jpg",
-        },
+          id: "t5",          title: "Trusted Partner",          quote: "The go-to e-mitra point for our village.",          name: "Rajesh T.",          role: "Farmer",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-man-saluting_23-2149061659.jpg"},
       ]}
       title="What Clients Say"
       description="Reliable services that make a difference."
@@ -248,20 +162,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "faq1",
-          title: "What documents do I need?",
-          content: "It depends on the application, contact us for a full list.",
-        },
+          id: "faq1",          title: "What documents do I need?",          content: "It depends on the application, contact us for a full list."},
         {
-          id: "faq2",
-          title: "Do you offer home delivery?",
-          content: "Yes, for specific high-value services.",
-        },
+          id: "faq2",          title: "Do you offer home delivery?",          content: "Yes, for specific high-value services."},
         {
-          id: "faq3",
-          title: "How can I contact you?",
-          content: "Call Parthviraj at 8890100340.",
-        },
+          id: "faq3",          title: "How can I contact you?",          content: "Call Parthviraj at 8890100340."},
       ]}
       title="Need Help? FAQs"
       description="Common questions regarding our e-mitra services."
@@ -273,14 +178,11 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={false}
       background={{
-        variant: "rotated-rays-animated",
-      }}
+        variant: "rotated-rays-animated"}}
       text="Contact Subham E-Mitra Today! Call Parthviraj Meena at 8890100340 for quick assistance."
       buttons={[
         {
-          text: "Call Now",
-          href: "tel:8890100340",
-        },
+          text: "Call Now",          href: "tel:8890100340"},
       ]}
     />
   </div>
@@ -290,33 +192,23 @@ export default function LandingPage() {
       logoText="Subham E-Mitra"
       columns={[
         {
-          title: "Quick Links",
-          items: [
+          title: "Quick Links",          items: [
             {
-              label: "Services",
-              href: "#features",
-            },
+              label: "Services",              href: "#features"},
             {
-              label: "Pricing",
-              href: "#pricing",
-            },
+              label: "Pricing",              href: "#pricing"},
             {
-              label: "Contact",
-              href: "#contact",
-            },
+              label: "Contact",              href: "#contact"},
           ],
         },
         {
-          title: "Connect",
-          items: [
+          title: "Connect",          items: [
             {
-              label: "Call: 8890100340",
-              href: "tel:8890100340",
-            },
+              label: "Call: 8890100340",              href: "tel:8890100340"},
           ],
         },
       ]}
-      copyrightText="© 2024 Subham E-Mitra. All rights reserved."
+      copyrightText="© 2024 Subham E-Mitra. Made with _rahul18x"
     />
   </div>
       </ReactLenis>
